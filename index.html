@@ -10,7 +10,7 @@
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:#000;color:#FAF7F0;overflow-x:clip;font-family:ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:17px;line-height:1.55;padding-bottom:calc(112px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
-  .state{position:fixed;top:8px;z-index:40;width:44px;height:44px;opacity:.01;margin:0;appearance:none;-webkit-appearance:none;background:transparent;border:0}
+  .state{position:fixed;top:0;left:0;z-index:40;width:1px;height:1px;opacity:.01;margin:0;appearance:none;-webkit-appearance:none;background:transparent;border:0;pointer-events:none}
   .page{--bg1:#0B1F18;--bg2:#14342A;--bg3:#1B2A4A;--ink:#FAF7F0;--soft:#DCEEE2;--accent:#8FD0B2;--accent2:#9CC6F2;--vivo:#FFD400;--glass:rgba(250,247,240,.08);--glass2:rgba(250,247,240,.14);--line:rgba(250,247,240,.26);min-height:100dvh;color:var(--ink);background:radial-gradient(760px 440px at 50% -60px,rgba(143,208,178,.22),transparent 65%),radial-gradient(660px 480px at 92% 30%,rgba(127,180,232,.16),transparent 65%),linear-gradient(165deg,var(--bg1),var(--bg2) 52%,var(--bg3))}
   #tema-rosa:checked~.page,#tema-rosa:checked~.tabbar,#tema-rosa:checked~.help{--bg1:#1A1226;--bg2:#2E1F42;--bg3:#472B4A;--ink:#FAF3E7;--soft:#F2E2E8;--accent:#D8C8F7;--accent2:#FFB4A2;--vivo:#FF7A59}
   .wrap{width:min(1160px,100%);margin:0 auto;padding:0 116px 0 20px}
@@ -22,6 +22,7 @@
   .hero{text-align:center;background:#000;padding:30px 116px 34px 20px;border-bottom:1px solid var(--line)}
   .logo{width:min(520px,100%);height:auto;object-fit:contain;display:block;margin:0 auto}
   .slogan{font-size:clamp(15px,2.6vw,19px);font-weight:800;letter-spacing:.02em;color:var(--accent);margin:2px 0 14px}
+  .noscript-note{color:var(--soft);max-width:52ch;margin:14px auto 0;font-size:15.5px}
   h1{font-size:clamp(32px,6.4vw,58px);line-height:1.08;margin:0 auto 14px;max-width:20ch;text-wrap:balance}
   h1 .hl{color:var(--vivo)}
   .lede{color:var(--soft);max-width:58ch;margin:0 auto;font-size:19px}
@@ -143,20 +144,35 @@
   }
   @media (min-width:1500px){.wrap{padding-right:20px}.hero{padding-right:20px}footer{padding-right:20px}}
   @media (max-width:699px){
-    .wrap{padding:0 100px 0 16px}
-    .hero{padding:24px 100px 28px 16px}
-    footer{padding-right:100px;padding-left:16px}
-    .ball-wrap{right:6px;width:86px}
-    .bubble{width:82px;font-size:12.5px}
+    body{padding-bottom:0;overflow:hidden}
+    .page{height:calc(100dvh - 168px - max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+    .wrap{padding:0 16px}
+    .hero{padding:24px 16px 28px}
+    footer{padding:28px 16px 18px}
+    .ball-wrap{right:10px;width:auto;bottom:calc(92px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+    .ball{flex-direction:row-reverse;gap:8px;padding:4px 0}
+    .bubble{width:86px;font-size:12.5px}
     .bola{width:48px;height:48px}
-    .help{right:12px;left:12px;bottom:calc(258px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+    button.volver-promo{left:14px;bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+    .help{right:12px;left:12px;bottom:calc(176px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));max-height:calc(100dvh - 196px - max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));overflow-y:auto}
     .btn{max-width:100%;text-align:center;justify-content:center}
     .sec{padding-top:42px}
   }
+  @media (max-width:380px){
+    .bubble{width:72px;font-size:11.5px}
+    .bola{width:42px;height:42px}
+    button.volver-promo{padding:10px 16px;font-size:15px}
+  }
+  @media print{
+    .page{height:auto;min-height:0;overflow:visible}
+    .tabbar,.ball-wrap,.volver-promo,.help{display:none!important}
+    body{padding-bottom:0;overflow:visible}
+  }
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bola .esfera,.bola .sombra{animation:none}}
   /* ===== Experiencia cuestionario Japy ===== */
-  #app{position:fixed;inset:0;z-index:60;overflow-y:auto;overscroll-behavior:contain;background:#F3F5F2;color:#1C2321;--t1:#1E5B47;--t2:#2E5F8A;--tsoft:#E2EEE7;--taccent:#D9A400;--ink2:#1C2321;--mut:#45524C;--card:#FFFFFF;--line2:#D8DED9}
+  #app{display:none;position:fixed;inset:0;z-index:60;overflow-y:auto;overscroll-behavior:contain;background:#F3F5F2;color:#1C2321;--t1:#1E5B47;--t2:#2E5F8A;--tsoft:#E2EEE7;--taccent:#D9A400;--ink2:#1C2321;--mut:#45524C;--card:#FFFFFF;--line2:#D8DED9}
   #app[data-theme="l4"]{--t1:#5B3A5E;--t2:#B4543F;--tsoft:#F1E6EE;--taccent:#D97757}
+  #app.js-on{display:block}
   #app.oculto{display:none}
   .app-wrap{width:min(1120px,100%);margin:0 auto;padding:28px 20px calc(40px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
   .app-top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:22px}
@@ -293,6 +309,7 @@
       <a class="btn btn-main" href="#como-funciona">Ver cómo funciona</a>
       <label class="btn btn-tema" for="tema-rosa"><span class="swatch" aria-hidden="true"></span><span class="off-rosa">Probar rosa L4</span><span class="on-rosa">Volver a Bosque sol L3</span></label>
     </div>
+    <noscript><p class="noscript-note">Aquí puedes leer todo sobre Japy. El cuestionario para armar tu panel necesita JavaScript activado.</p></noscript>
     <div class="mock glass" aria-label="Ejemplo de bandeja unificada y embudo de Japy">
       <div class="mock-top"><strong>Bandeja unificada y embudo</strong><span class="tag">Todo en un solo lugar</span></div>
       <div class="canales"><span><b>●</b> WhatsApp</span><span><b>●</b> Instagram</span><span><b>●</b> Facebook</span><span><b>●</b> CRM</span><span><b>●</b> Finanzas</span></div>
@@ -425,6 +442,7 @@
   var KEY="japy-cuestionario-demo-v1";
   var app=document.getElementById("app"), vista=document.getElementById("vista");
   var volver=document.getElementById("btn-volver-app");
+  app.classList.add("js-on");
   var NICHOS={salon:"Salón / belleza",gym:"Gym / fitness",tienda:"Tienda / boutique",comida:"Comida",taller:"Taller / servicios",otro:"Otro negocio"};
   var CLIENTES={mujeres:"Mujeres",hombres:"Hombres",familias:"Familias",negocios:"Otros negocios",jovenes:"Jóvenes",todos:"Un poco de todo"};
   var PRIORIDADES={vender:"Vender más",orden:"Orden",cobrar:"Cobrar",contenido:"Contenido"};
@@ -478,7 +496,7 @@
     var d=document.getElementById("btn-ir-dash");if(d)d.addEventListener("click",dashboard);
     foco();
   }
-  function verPromo(){app.classList.add("oculto");volver.classList.add("visible");window.scrollTo(0,0);}
+  function verPromo(){app.classList.add("oculto");volver.classList.add("visible");window.scrollTo(0,0);var pg=document.querySelector(".page");if(pg)pg.scrollTop=0;}
   volver.addEventListener("click",function(){app.classList.remove("oculto");volver.classList.remove("visible");});
   document.getElementById("btn-promo-top").addEventListener("click",verPromo);
   /* ---------- Preguntas ---------- */
@@ -575,7 +593,7 @@
       +'<div class="qgrid"><section class="qcard"><h2 data-foco tabindex="-1">'+esc(q.t)+'</h2><p class="ayuda-q">'+esc(q.a)+'</p>'+q.html()
       +'<div class="qnav"><button type="button" class="pill ghost" id="btn-atras">'+(editandoDesde?"Cancelar":"Atrás")+'</button>'
       +'<button type="button" class="pill" id="btn-siguiente">'+(editandoDesde?"Guardar y volver":paso===10?"Ver mi panel":"Siguiente")+'</button></div>'
-      +'<p class="nota-q">Si algo no tienes, toca <strong>«No tengo»</strong> y sigue: Japy propone y nunca te bloquea.</p></section>'
+      +'<p class="nota-q">Si algo no tienes, sigue sin bloquearte: Japy propone y lo cambias en <strong>Mi negocio</strong> cuando quieras.</p></section>'
       +previewHTML()+'</div>';
     q.bind();
     document.getElementById("btn-atras").addEventListener("click",function(){
@@ -602,16 +620,16 @@
     var cliente=estado.cliente?CLIENTES[estado.cliente].toLowerCase():"tus clientes";
     return {
       crm:{nombre:"CRM",resumen:"Tus clientes de <strong>"+esc(nichoTxt().toLowerCase())+"</strong>, prospectos y proveedores en un solo lugar, con recordatorios de seguimiento.",
-        intro:["Aquí encuentras a tus clientes, prospectos y proveedores, con el servicio que ya entregaste.","El botón de cada tarjeta abre su sección; en <strong>Mi negocio</strong> cambias tus datos una sola vez.","Se usa así: importas tu cartera, Japy te avisa a quién dar seguimiento y registras cada venta."],
+        intro:["Aquí encuentras a tus clientes, prospectos y proveedores, con el servicio que ya entregaste.","Abajo tienes dos botones: <strong>«Volver a mi Home»</strong> te regresa a tus 4 secciones y <strong>«Mi negocio»</strong> te deja cambiar tus datos una sola vez.","Se usa así: importas tu cartera, Japy te avisa a quién dar seguimiento y registras cada venta."],
         puntos:["Importar desde "+(estado.herramientas.length&&estado.herramientas[0]!=="Ninguna"?esc(estado.herramientas.join(", ").toLowerCase()):"PDF, papel, HTML o foto"),"Recordatorios para "+esc(cliente),"Análisis de tu cartera"]},
       redes:{nombre:"Redes sociales",resumen:"Imágenes y reels de <strong>"+esc(nichoTxt().toLowerCase())+"</strong> para "+esc(cliente)+", con tu marca <strong>"+esc(paletaTxt())+"</strong>"+(estado.redes.length&&estado.redes[0]!=="Ninguna"?" para <strong>"+esc(redesTxt())+"</strong>":"")+".",
-        intro:["Aquí generas imágenes y reels a la medida de tu negocio, con captions y consejos.","El botón <strong>Generar</strong> crea 3 imágenes y 3 reels; tú eliges la pieza que te gusta.","Se usa así: Japy revisa la moda de tu nicho, genera con tu logo y tus colores, y tú publicas."],
+        intro:["Aquí generas imágenes y reels a la medida de tu negocio, con captions y consejos.","Abajo tienes dos botones: <strong>«Volver a mi Home»</strong> te regresa a tus 4 secciones y <strong>«Mi negocio»</strong> te deja cambiar tu logo, tu paleta y tus redes.","Se usa así: Japy revisa la moda de tu nicho, genera con tu logo y tus colores, y tú publicas."],
         puntos:["3 imágenes + 3 reels por generación","Tu logo y tu paleta "+esc(paletaTxt()),"Fuente y prompt de cada idea"]},
       finanzas:{nombre:"Finanzas",resumen:"Lo que entra y sale de <strong>"+esc(nombre())+"</strong> en un resumen claro, con tu contador inteligente para el SAT.",
-        intro:["Aquí ves tus ingresos y gastos ordenados, sin hojas sueltas.","El botón de tu <strong>contador inteligente</strong> responde tus dudas del SAT.","Se usa así: registras lo que entra y sale, y revisas tu resumen cuando quieras."],
+        intro:["Aquí ves tus ingresos y gastos ordenados, sin hojas sueltas.","Abajo tienes dos botones: <strong>«Volver a mi Home»</strong> te regresa a tus 4 secciones y <strong>«Mi negocio»</strong> te deja cambiar los datos de tu negocio.","Se usa así: registras lo que entra y sale, y revisas tu resumen cuando quieras."],
         puntos:["Resumen claro de tu negocio","Contador inteligente (SAT)","Finanzas personales como extra"]},
       whatsapp:{nombre:"WhatsApp",resumen:estado.wa==="business"?"Tu WhatsApp Business"+(estado.waNum?" <strong>"+esc(estado.waNum)+"</strong>":"")+" queda listo para conectar con guía. Japy propone, tú envías.":"Japy propone la respuesta para "+esc(cliente)+" y tú decides con un clic. La conexión se hace contigo, guiada.",
-        intro:["Aquí llegan tus mensajes y Japy te propone la respuesta con el historial del cliente.","El botón <strong>Enviar</strong> manda solo lo que tú apruebas; nada sale sin tu clic.","Se usa así: revisas la respuesta propuesta, la ajustas si quieres y das enviar."],
+        intro:["Aquí llegan tus mensajes y Japy te propone la respuesta con el historial del cliente.","Abajo tienes dos botones: <strong>«Volver a mi Home»</strong> te regresa a tus 4 secciones y <strong>«Mi negocio»</strong> te deja cambiar tu número y tus datos.","Se usa así: cuando conectes tu WhatsApp, revisas la respuesta propuesta y tú decides si se manda; nada sale sin tu aprobación."],
         puntos:["Respuesta propuesta, tú envías","Análisis de cierres y trabas","Conexión guiada en Meta Business"]}
     };
   }
