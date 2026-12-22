@@ -251,7 +251,7 @@
   .seccion-intro p{margin:0 0 6px;color:#2B2B2E}
   .seccion-intro p:last-child{margin-bottom:0}
   .seccion-intro strong{color:var(--t1)}
-  .minegocio-filas{display:grid;gap:11px}
+  .ecosistema-filas{display:grid;gap:11px}
   .fila{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:#FAFAFA;border:1.5px solid var(--line2);border-radius:20px;padding:15px 18px}
   .fila span{color:var(--mut);font-weight:700;display:block;font-size:14px}
   .fila strong{font-size:17.5px;overflow-wrap:anywhere}
@@ -482,6 +482,75 @@
     .card,.pasos li,.vs-card,.incluye li,.dash-card,.opt,.ball{transition:none}
     .card:hover,.pasos li:hover,.vs-card:hover,.incluye li:hover,.dash-card:hover,.opt:hover,.ball:hover{transform:none}
   }
+
+  /* ===== Tu ecosistema: base blanco/negro/grises, UN color del negocio ===== */
+  :root{--acento-negocio:#2E2A72;--acento-vivo:#2E2A72}
+  .hero::before{border-color:var(--acento-vivo)}
+  .canales span b{color:var(--acento-vivo)}
+  .card .ico{border-color:var(--acento-vivo)}
+  .card:hover,.pasos li:hover,.vs-card:hover,.incluye li:hover{border-color:var(--acento-vivo)}
+  .pasos .num{background:var(--acento-negocio)}
+  .muninn-rasgos .cuad{background:var(--acento-negocio);border-color:var(--acento-vivo)}
+  .tab .piso{background:linear-gradient(92deg,transparent,var(--acento-vivo),transparent)}
+  #sec-crm:checked~.tabbar .tab-crm,#sec-redes:checked~.tabbar .tab-redes,#sec-finanzas:checked~.tabbar .tab-finanzas,#sec-whatsapp:checked~.tabbar .tab-whatsapp{background:var(--acento-negocio)}
+  #app{--acento:#2E2A72;--acento-suave:rgba(46,42,114,.1)}
+  .pill{background:var(--acento);border-color:var(--acento)}
+  .pill:hover{background:#171717;border-color:#171717}
+  .pill.ghost{background:#fff;color:#171717;border-color:#C4C4C8}
+  .pill.ghost:hover{background:#fff;border-color:var(--acento)}
+  .prog i{background:var(--acento)}
+  .opt:hover{border-color:var(--acento)}
+  .opt[aria-pressed="true"]{background:var(--acento-suave);border-color:var(--acento)}
+  .opt[aria-pressed="true"] .punto{background:var(--acento);border-color:var(--acento)}
+  .opt[aria-pressed="true"] .pos{background:var(--acento);border-color:var(--acento)}
+  .pv-cards div.destacada{border-color:var(--acento);background:var(--acento-suave)}
+  .pv-cards div.destacada .pv-num{background:var(--acento)}
+  .dash-head::before{background:var(--acento)}
+  .dash-card.destacada{border-color:var(--acento)}
+  .dash-card:hover{border-color:var(--acento)}
+  .dash-card .ico2{background:var(--acento-suave);color:var(--acento)}
+  .empieza{background:var(--acento)}
+  .orden-estado{background:var(--acento-suave);color:#171717}
+  .orden-fila.primera{border-color:var(--acento);background:var(--acento-suave)}
+  .orden-fila .pos{background:var(--acento)}
+  .mascota-slide.elegida{border-color:var(--acento);background:var(--acento-suave)}
+  .modo-neutro.elegido{border-color:var(--acento);background:var(--acento-suave)}
+  .puntos span.activo{background:var(--acento)}
+  .eco-head{display:flex;flex-wrap:wrap;gap:22px;align-items:center;background:#fff;border:1px solid var(--line2);border-radius:14px;padding:32px 30px;margin-bottom:18px}
+  .eco-logo{width:92px;height:92px;flex:none;background:#0B0B10;color:#fff;display:grid;place-items:center;font-size:44px;font-weight:900;position:relative;overflow:hidden}
+  .eco-logo img{width:100%;height:100%;object-fit:cover;display:block}
+  .eco-logo::after{content:"";position:absolute;right:0;bottom:0;width:20px;height:20px;background:var(--acento)}
+  .eco-head .eco-id{flex:1;min-width:220px}
+  .eco-head h2{margin:0 0 6px;overflow-wrap:anywhere}
+  .eco-head p{margin:0;color:var(--mut);font-size:17.5px}
+  .eco-tag{display:inline-block;background:#171717;color:#fff;font-weight:800;font-size:13px;border-radius:6px;padding:4px 11px;margin-bottom:12px}
+  .eco-edits{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}
+  .eco-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-bottom:8px;perspective:1000px}
+  .eco-card{background:#fff;border:1px solid var(--line2);border-radius:14px;padding:28px 26px;transition:transform .35s ease,border-color .35s ease;transform-style:preserve-3d}
+  .eco-card:hover{transform:perspective(900px) rotateX(2.5deg) rotateY(-2.5deg) translateY(-3px);border-color:var(--acento)}
+  .eco-card h3{margin:0 0 6px;font-size:22px}
+  .eco-card p{color:var(--mut);margin:0 0 14px}
+  .eco-card p strong{color:#171717}
+  .eco-arte{width:150px;max-width:55vw;margin:4px 0 10px}
+  .eco-arte svg{display:block;width:100%;height:auto}
+  .eco-swatches{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 14px}
+  .eco-swatches span{width:46px;height:46px;border:1px solid rgba(0,0,0,.18);flex:none}
+  .eco-acento{display:inline-block;width:16px;height:16px;background:var(--acento);vertical-align:-2px;margin:0 4px}
+  .eco-h{font-size:clamp(23px,3.6vw,30px);margin:34px 0 6px}
+  .eco-h-sub{color:var(--mut);margin:0 0 18px;font-size:17px}
+  .eco-orden{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;perspective:1000px}
+  .eco-sec{background:#fff;border:1px solid var(--line2);border-radius:14px;padding:24px;display:flex;flex-direction:column;transition:transform .35s ease,border-color .35s ease;transform-style:preserve-3d}
+  .eco-sec:hover{transform:perspective(900px) rotateX(2.5deg) rotateY(-2.5deg) translateY(-3px);border-color:var(--acento)}
+  .eco-sec.primera{border-color:var(--acento);background:var(--acento-suave)}
+  .eco-pos{display:flex;align-items:center;gap:11px;font-weight:900;margin-bottom:14px}
+  .eco-pos .num{width:38px;height:38px;flex:none;display:grid;place-items:center;background:var(--acento);color:#fff;font-size:18px}
+  .eco-sec .ico2{width:52px;height:52px;border-radius:9px;display:grid;place-items:center;background:#fff;color:var(--acento);border:1px solid var(--line2);margin-bottom:12px}
+  .eco-sec .ico2 svg{width:29px;height:29px}
+  .eco-sec h4{margin:0 0 5px;font-size:21px}
+  .eco-sec p{color:#3F3F46;margin:0 0 16px}
+  .eco-sec .pill{margin-top:auto;align-self:flex-start}
+  @media (min-width:700px){.eco-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.eco-orden{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (prefers-reduced-motion:reduce){.eco-card,.eco-sec{transition:none}.eco-card:hover,.eco-sec:hover{transform:none}}
 </style>
 </head>
 <body>
@@ -518,7 +587,7 @@
 
     <section class="sec" aria-labelledby="muninn-titulo">
       <div class="muninn-sec">
-        <div class="muninn-arte"><span style="display:block" aria-hidden="true"><svg class="muninn-svg" viewBox="0 0 220 220"><g transform="rotate(10 40 44)"><rect class="sq" x="28" y="32" width="24" height="24" fill="none" stroke="#8B87C9" stroke-width="2.5"/></g><g transform="rotate(-8 66 26)"><rect class="sq sq2" x="57" y="17" width="17" height="17" fill="#2E2A72"/></g><g class="muninn-cuerpo"><path d="M66 148 L26 194 L50 198 L80 160 Z" fill="#17172A"/><path d="M78 158 L52 204 L74 202 L92 164 Z" fill="#23204D"/><path d="M128 60 L116 38 L140 50 Z" fill="#0B0B12"/><path d="M143 57 L141 34 L156 50 Z" fill="#0B0B12"/><path d="M64 154 C54 116 74 76 112 60 C132 52 154 58 164 74 L198 86 L166 98 C172 128 156 154 126 164 C100 172 70 168 64 154 Z" fill="#0B0B12"/><path d="M162 72 L200 86 L164 98 C168 88 168 80 162 72 Z" fill="#1C1A3E"/><g class="ala"><path d="M84 94 C106 80 134 86 146 108 C136 138 108 152 84 144 C74 128 74 106 84 94 Z" fill="#2E2A72"/><path d="M90 108 C108 100 126 104 138 116 M90 124 C106 118 122 122 132 132" fill="none" stroke="#8B87C9" stroke-width="3" stroke-linecap="round" opacity=".6"/></g><circle class="ojo" cx="146" cy="78" r="5.5" fill="#FFFFFF"/><path d="M104 164 L104 186 M122 164 L122 186" stroke="#0B0B12" stroke-width="4.5" stroke-linecap="round"/><rect x="70" y="188" width="22" height="22" fill="none" stroke="#A1A1AA" stroke-width="2.5"/><rect x="98" y="184" width="30" height="30" fill="#0B0B12"/><rect x="134" y="188" width="22" height="22" fill="#2E2A72"/></g></svg></span></div>
+        <div class="muninn-arte"><span style="display:block" aria-hidden="true"><svg class="muninn-svg" viewBox="0 0 220 220"><g transform="rotate(10 40 44)"><rect class="sq" x="28" y="32" width="24" height="24" fill="none" stroke="#8B87C9" stroke-width="2.5"/></g><g transform="rotate(-8 66 26)"><rect class="sq sq2" x="57" y="17" width="17" height="17" style="fill:var(--acento-vivo)"/></g><g class="muninn-cuerpo"><path d="M66 148 L26 194 L50 198 L80 160 Z" fill="#17172A"/><path d="M78 158 L52 204 L74 202 L92 164 Z" fill="#23204D"/><path d="M128 60 L116 38 L140 50 Z" fill="#0B0B12"/><path d="M143 57 L141 34 L156 50 Z" fill="#0B0B12"/><path d="M64 154 C54 116 74 76 112 60 C132 52 154 58 164 74 L198 86 L166 98 C172 128 156 154 126 164 C100 172 70 168 64 154 Z" fill="#0B0B12"/><path d="M162 72 L200 86 L164 98 C168 88 168 80 162 72 Z" fill="#1C1A3E"/><g class="ala"><path d="M84 94 C106 80 134 86 146 108 C136 138 108 152 84 144 C74 128 74 106 84 94 Z" fill="#2E2A72"/><path d="M90 108 C108 100 126 104 138 116 M90 124 C106 118 122 122 132 132" fill="none" stroke="#8B87C9" stroke-width="3" stroke-linecap="round" opacity=".6"/></g><circle class="ojo" cx="146" cy="78" r="5.5" fill="#FFFFFF"/><path d="M104 164 L104 186 M122 164 L122 186" stroke="#0B0B12" stroke-width="4.5" stroke-linecap="round"/><rect x="70" y="188" width="22" height="22" fill="none" stroke="#A1A1AA" stroke-width="2.5"/><rect x="98" y="184" width="30" height="30" fill="#0B0B12"/><rect x="134" y="188" width="22" height="22" fill="#2E2A72"/></g></svg></span></div>
         <div>
           <h2 id="muninn-titulo">Conoce a Muninn, tu cuervo</h2>
           <p class="sub" style="margin-bottom:0">Negro e índigo, sin ruido. Muninn es la mascota y la ayuda de Japy: está activo en tu negocio, recuerda por ti y mantiene todo en orden.</p>
@@ -624,7 +693,7 @@
   <label class="tab tab-whatsapp" for="sec-whatsapp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 12a8.5 8.5 0 0 1-12.4 7.5L3.5 20.5l1.1-4.4A8.5 8.5 0 1 1 20.5 12Z"/><path d="M8.8 10.2c.5 2.3 2.7 4.5 5 5l1.4-1.4 2.3 1.1c-.3 1.4-1.3 2.1-2.7 1.9-3.9-.6-7-3.7-7.6-7.6-.2-1.4.5-2.4 1.9-2.7l1.1 2.3-1.4 1.4Z"/></svg><span class="piso" aria-hidden="true"></span><span class="refl" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 12a8.5 8.5 0 0 1-12.4 7.5L3.5 20.5l1.1-4.4A8.5 8.5 0 1 1 20.5 12Z"/><path d="M8.8 10.2c.5 2.3 2.7 4.5 5 5l1.4-1.4 2.3 1.1c-.3 1.4-1.3 2.1-2.7 1.9-3.9-.6-7-3.7-7.6-7.6-.2-1.4.5-2.4 1.9-2.7l1.1 2.3-1.4 1.4Z"/></svg></span>WhatsApp</label>
 </nav>
 
-<div class="ball-wrap"><label class="ball" for="ayuda"><span class="muninn-mini" aria-hidden="true"><svg class="muninn-svg" viewBox="0 0 220 220"><g transform="rotate(10 40 44)"><rect class="sq" x="28" y="32" width="24" height="24" fill="none" stroke="#8B87C9" stroke-width="2.5"/></g><g transform="rotate(-8 66 26)"><rect class="sq sq2" x="57" y="17" width="17" height="17" fill="#2E2A72"/></g><g class="muninn-cuerpo"><path d="M66 148 L26 194 L50 198 L80 160 Z" fill="#17172A"/><path d="M78 158 L52 204 L74 202 L92 164 Z" fill="#23204D"/><path d="M128 60 L116 38 L140 50 Z" fill="#0B0B12"/><path d="M143 57 L141 34 L156 50 Z" fill="#0B0B12"/><path d="M64 154 C54 116 74 76 112 60 C132 52 154 58 164 74 L198 86 L166 98 C172 128 156 154 126 164 C100 172 70 168 64 154 Z" fill="#0B0B12"/><path d="M162 72 L200 86 L164 98 C168 88 168 80 162 72 Z" fill="#1C1A3E"/><g class="ala"><path d="M84 94 C106 80 134 86 146 108 C136 138 108 152 84 144 C74 128 74 106 84 94 Z" fill="#2E2A72"/><path d="M90 108 C108 100 126 104 138 116 M90 124 C106 118 122 122 132 132" fill="none" stroke="#8B87C9" stroke-width="3" stroke-linecap="round" opacity=".6"/></g><circle class="ojo" cx="146" cy="78" r="5.5" fill="#FFFFFF"/><path d="M104 164 L104 186 M122 164 L122 186" stroke="#0B0B12" stroke-width="4.5" stroke-linecap="round"/><rect x="70" y="188" width="22" height="22" fill="none" stroke="#A1A1AA" stroke-width="2.5"/><rect x="98" y="184" width="30" height="30" fill="#0B0B12"/><rect x="134" y="188" width="22" height="22" fill="#2E2A72"/></g></svg></span><span class="bubble">Soy Muninn<small>Recuerdo y te ayudo · tócame</small></span></label></div>
+<div class="ball-wrap"><label class="ball" for="ayuda"><span class="muninn-mini" aria-hidden="true"><svg class="muninn-svg" viewBox="0 0 220 220"><g transform="rotate(10 40 44)"><rect class="sq" x="28" y="32" width="24" height="24" fill="none" stroke="#8B87C9" stroke-width="2.5"/></g><g transform="rotate(-8 66 26)"><rect class="sq sq2" x="57" y="17" width="17" height="17" style="fill:var(--acento-vivo)"/></g><g class="muninn-cuerpo"><path d="M66 148 L26 194 L50 198 L80 160 Z" fill="#17172A"/><path d="M78 158 L52 204 L74 202 L92 164 Z" fill="#23204D"/><path d="M128 60 L116 38 L140 50 Z" fill="#0B0B12"/><path d="M143 57 L141 34 L156 50 Z" fill="#0B0B12"/><path d="M64 154 C54 116 74 76 112 60 C132 52 154 58 164 74 L198 86 L166 98 C172 128 156 154 126 164 C100 172 70 168 64 154 Z" fill="#0B0B12"/><path d="M162 72 L200 86 L164 98 C168 88 168 80 162 72 Z" fill="#1C1A3E"/><g class="ala"><path d="M84 94 C106 80 134 86 146 108 C136 138 108 152 84 144 C74 128 74 106 84 94 Z" fill="#2E2A72"/><path d="M90 108 C108 100 126 104 138 116 M90 124 C106 118 122 122 132 132" fill="none" stroke="#8B87C9" stroke-width="3" stroke-linecap="round" opacity=".6"/></g><circle class="ojo" cx="146" cy="78" r="5.5" fill="#FFFFFF"/><path d="M104 164 L104 186 M122 164 L122 186" stroke="#0B0B12" stroke-width="4.5" stroke-linecap="round"/><rect x="70" y="188" width="22" height="22" fill="none" stroke="#A1A1AA" stroke-width="2.5"/><rect x="98" y="184" width="30" height="30" fill="#0B0B12"/><rect x="134" y="188" width="22" height="22" fill="#2E2A72"/></g></svg></span><span class="bubble">Soy Muninn<small>Recuerdo y te ayudo · tócame</small></span></label></div>
 
 <aside class="help" aria-label="Ayuda de Japy">
   <label class="cerrar" for="ayuda" aria-label="Cerrar ayuda">×</label>
@@ -636,7 +705,7 @@
 <div id="app" data-theme="neutro-bn" role="region" aria-label="Arma tu Japy">
   <div class="app-wrap">
     <div class="app-top">
-      <div class="app-brand"><span class="mini-muninn" aria-hidden="true"><svg class="muninn-svg" viewBox="0 0 220 220"><g transform="rotate(10 40 44)"><rect class="sq" x="28" y="32" width="24" height="24" fill="none" stroke="#8B87C9" stroke-width="2.5"/></g><g transform="rotate(-8 66 26)"><rect class="sq sq2" x="57" y="17" width="17" height="17" fill="#2E2A72"/></g><g class="muninn-cuerpo"><path d="M66 148 L26 194 L50 198 L80 160 Z" fill="#17172A"/><path d="M78 158 L52 204 L74 202 L92 164 Z" fill="#23204D"/><path d="M128 60 L116 38 L140 50 Z" fill="#0B0B12"/><path d="M143 57 L141 34 L156 50 Z" fill="#0B0B12"/><path d="M64 154 C54 116 74 76 112 60 C132 52 154 58 164 74 L198 86 L166 98 C172 128 156 154 126 164 C100 172 70 168 64 154 Z" fill="#0B0B12"/><path d="M162 72 L200 86 L164 98 C168 88 168 80 162 72 Z" fill="#1C1A3E"/><g class="ala"><path d="M84 94 C106 80 134 86 146 108 C136 138 108 152 84 144 C74 128 74 106 84 94 Z" fill="#2E2A72"/><path d="M90 108 C108 100 126 104 138 116 M90 124 C106 118 122 122 132 132" fill="none" stroke="#8B87C9" stroke-width="3" stroke-linecap="round" opacity=".6"/></g><circle class="ojo" cx="146" cy="78" r="5.5" fill="#FFFFFF"/><path d="M104 164 L104 186 M122 164 L122 186" stroke="#0B0B12" stroke-width="4.5" stroke-linecap="round"/><rect x="70" y="188" width="22" height="22" fill="none" stroke="#A1A1AA" stroke-width="2.5"/><rect x="98" y="184" width="30" height="30" fill="#0B0B12"/><rect x="134" y="188" width="22" height="22" fill="#2E2A72"/></g></svg></span><span>Japy<small>tu mano derecha en tu negocio</small></span></div>
+      <div class="app-brand"><span class="mini-muninn" aria-hidden="true"><svg class="muninn-svg" viewBox="0 0 220 220"><g transform="rotate(10 40 44)"><rect class="sq" x="28" y="32" width="24" height="24" fill="none" stroke="#8B87C9" stroke-width="2.5"/></g><g transform="rotate(-8 66 26)"><rect class="sq sq2" x="57" y="17" width="17" height="17" style="fill:var(--acento-vivo)"/></g><g class="muninn-cuerpo"><path d="M66 148 L26 194 L50 198 L80 160 Z" fill="#17172A"/><path d="M78 158 L52 204 L74 202 L92 164 Z" fill="#23204D"/><path d="M128 60 L116 38 L140 50 Z" fill="#0B0B12"/><path d="M143 57 L141 34 L156 50 Z" fill="#0B0B12"/><path d="M64 154 C54 116 74 76 112 60 C132 52 154 58 164 74 L198 86 L166 98 C172 128 156 154 126 164 C100 172 70 168 64 154 Z" fill="#0B0B12"/><path d="M162 72 L200 86 L164 98 C168 88 168 80 162 72 Z" fill="#1C1A3E"/><g class="ala"><path d="M84 94 C106 80 134 86 146 108 C136 138 108 152 84 144 C74 128 74 106 84 94 Z" fill="#2E2A72"/><path d="M90 108 C108 100 126 104 138 116 M90 124 C106 118 122 122 132 132" fill="none" stroke="#8B87C9" stroke-width="3" stroke-linecap="round" opacity=".6"/></g><circle class="ojo" cx="146" cy="78" r="5.5" fill="#FFFFFF"/><path d="M104 164 L104 186 M122 164 L122 186" stroke="#0B0B12" stroke-width="4.5" stroke-linecap="round"/><rect x="70" y="188" width="22" height="22" fill="none" stroke="#A1A1AA" stroke-width="2.5"/><rect x="98" y="184" width="30" height="30" fill="#0B0B12"/><rect x="134" y="188" width="22" height="22" fill="#2E2A72"/></g></svg></span><span>Japy<small>tu mano derecha en tu negocio</small></span></div>
       <button type="button" class="pill ghost small" id="btn-promo-top">Ver la página de Japy</button>
     </div>
     <div id="vista"></div>
@@ -706,22 +775,22 @@
   }
   function mascotaSVG(tipo,colores){
     /* Muninn, el cuervo de Japy: siempre negro e índigo, minimalista.
-       El color personalizable del negocio vive solo en fondo y detalle. */
-    var uid="mg"+(++svgUid);
+       Un solo color saturado del negocio: acentos, botones y cuadrito de detalle. */
+    var uid="mg"+(++svgUid),acento=colorAcento();
     var inicial=esc(nombre().charAt(0).toUpperCase());
     var badge=estado.logo
       ?'<clipPath id="'+uid+'c"><rect x="98" y="184" width="30" height="30"/></clipPath><image href="'+estado.logo+'" x="98" y="184" width="30" height="30" preserveAspectRatio="xMidYMid slice" clip-path="url(#'+uid+'c)"/><rect x="98" y="184" width="30" height="30" fill="none" stroke="#0B0B12" stroke-width="2"/>'
       :'<rect x="98" y="184" width="30" height="30" fill="#0B0B12"/><text x="113" y="206" text-anchor="middle" font-size="18" font-weight="900" fill="#FFFFFF">'+inicial+'</text>';
     var cuadrados='<g transform="rotate(10 40 44)"><rect class="sq" x="28" y="32" width="24" height="24" fill="none" stroke="#8B87C9" stroke-width="2.5"/></g>'
-      +'<g transform="rotate(-8 66 26)"><rect class="sq sq2" x="57" y="17" width="17" height="17" fill="#2E2A72"/></g>';
+      +'<g transform="rotate(-8 66 26)"><rect class="sq sq2" x="57" y="17" width="17" height="17" fill="'+acento+'"/></g>';
     if(tipo==="3"){
-      cuadrados='<rect class="sq" x="30" y="30" width="20" height="20" fill="#2E2A72"/>'
+      cuadrados='<rect class="sq" x="30" y="30" width="20" height="20" fill="'+acento+'"/>'
         +'<rect class="sq sq2" x="56" y="30" width="20" height="20" fill="none" stroke="#8B87C9" stroke-width="2.5"/>'
         +'<rect class="sq sq2" x="30" y="56" width="20" height="20" fill="none" stroke="#A1A1AA" stroke-width="2.5"/>'
         +'<rect class="sq" x="56" y="56" width="20" height="20" fill="#0B0B12"/>';
     }else if(tipo==="2"){
       cuadrados='<g transform="rotate(12 34 70)"><rect class="sq" x="22" y="58" width="24" height="24" fill="none" stroke="#8B87C9" stroke-width="2.5"/></g>'
-        +'<g transform="rotate(-10 58 104)"><rect class="sq sq2" x="49" y="95" width="17" height="17" fill="#2E2A72"/></g>'
+        +'<g transform="rotate(-10 58 104)"><rect class="sq sq2" x="49" y="95" width="17" height="17" fill="'+acento+'"/></g>'
         +'<rect class="sq" x="30" y="128" width="13" height="13" fill="#0B0B12"/>';
     }
     var ala=tipo==="2"
@@ -741,7 +810,7 @@
       +'<path d="M104 164 L104 186 M122 164 L122 186" stroke="#0B0B12" stroke-width="4.5" stroke-linecap="round"/>'
       +'<rect x="70" y="188" width="22" height="22" fill="none" stroke="#A1A1AA" stroke-width="2.5"/>'
       +badge
-      +'<rect x="134" y="188" width="22" height="22" fill="#2E2A72"/>'
+      +'<rect x="134" y="188" width="22" height="22" fill="'+acento+'"/>'
       +'</g></svg>';
   }
   function mascotaArte(tipo){
@@ -750,6 +819,22 @@
   }
   function redesTxt(){return estado.redes.length?estado.redes.join(", "):"Sin redes todavía";}
   function prioridadTxt(){return SEC_HOME[ordenCompleto()[0]].nombre;}
+  function rgbDe(c){c=hexOk(c);return [parseInt(c.slice(1,3),16),parseInt(c.slice(3,5),16),parseInt(c.slice(5,7),16)];}
+  function colorAcento(){
+    /* UN color saturado del negocio; si su paleta es neutra, el indigo de Muninn. */
+    var cs=coloresPaleta();
+    for(var i=0;i<cs.length;i++){var r=rgbDe(cs[i]);if(Math.max(r[0],r[1],r[2])-Math.min(r[0],r[1],r[2])>=48)return hexOk(cs[i]);}
+    return "#2E2A72";
+  }
+  function acentoOscuro(c){
+    /* El mismo color, oscurecido solo lo necesario para leerse en botones. */
+    var r=rgbDe(c);
+    function lum(v){v=v/255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);}
+    function contraste(v){var l=0.2126*lum(v[0])+0.7152*lum(v[1])+0.0722*lum(v[2]);return 1.05/(l+0.05);}
+    var n=0;
+    while(contraste(r)<4.5&&n<24){r=r.map(function(v){return Math.round(v*0.88);});n++;}
+    return "#"+r.map(function(v){return v.toString(16).padStart(2,"0");}).join("");
+  }
   function aplicarTema(){
     /* Japy siempre en negro, blanco y grises. El color del negocio vive
        solo en el fondo/detalle personalizable: franja del Home, fondo
@@ -760,6 +845,15 @@
     app.style.setProperty("--tsoft","#ECECEC");
     app.style.setProperty("--taccent","#171717");
     app.style.setProperty("--marca-fondo",fondoSeda(coloresPaleta()));
+    var ac=colorAcento(),acOsc=acentoOscuro(ac),acRgb=rgbDe(ac);
+    app.style.setProperty("--acento",acOsc);
+    app.style.setProperty("--acento-suave","rgba("+acRgb[0]+","+acRgb[1]+","+acRgb[2]+",.1)");
+    /* Nombre, paleta y contexto se actualizan en toda la pagina, en vivo. */
+    document.documentElement.style.setProperty("--acento-negocio",acOsc);
+    document.documentElement.style.setProperty("--acento-vivo",ac);
+    document.title=estado.nombre.trim()?nombre()+" \u00b7 Japy, tu mano derecha":"Japy: tu mano derecha en tu negocio";
+    var mt=document.querySelector(".mock-top strong");
+    if(mt)mt.textContent="Bandeja unificada y embudo"+(estado.nombre.trim()?" \u00b7 "+nombre():"");
   }
   function foco(){var h=vista.querySelector("[data-foco]");if(h)h.focus({preventScroll:true});app.scrollTop=0;}
   function previewHTML(){
@@ -790,7 +884,7 @@
       +'<div class="mascota-ejemplo">'+(estado.mascota==="neutro"?mascotaArte("neutro"):mascotaSVG(estado.mascota||"1",coloresPaleta()))+'</div>'
       +'<p class="ejemplo-txt">'+esc(estado.mascota?mascotaTxt()+" · "+paletaTxt():"Muninn, tu cuervo · blanco, negro y grises")+'</p>'
       +'<p class="dice">«Soy Muninn: recuerdo, organizo y te ayudo»</p>'
-      +'<ul class="chips-info"><li>2 minutos</li><li>Muninn negro e índigo, siempre</li><li>Tu color solo en fondo y detalle</li><li>Se cambia en Mi negocio</li></ul>'
+      +'<ul class="chips-info"><li>2 minutos</li><li>Muninn negro e índigo, siempre</li><li>Un color tuyo en acentos y botones</li><li>Se cambia en Tu ecosistema</li></ul>'
       +'<div class="acciones"><button type="button" class="pill" id="btn-empezar">Empezar</button>'
       +(estado.done?'<button type="button" class="pill ghost" id="btn-ir-dash">Ir a mi panel</button>':"")
       +'<button type="button" class="pill ghost" id="btn-promo">Ver la página de Japy</button></div></section>';
@@ -846,7 +940,7 @@
       });
       vista.querySelector("[data-valor=sin]").addEventListener("click",function(){estado.sinLogo=!estado.sinLogo;if(estado.sinLogo)estado.logo="";guardar();pregunta(false);});
     }},
-    {t:"Elige los colores de tu negocio",a:"Japy se queda en blanco, negro y grises, y Muninn en negro e índigo. Tu color personalizable vive solo en el fondo de tu panel y en el detalle, para que se note que es de tu negocio. Tu paleta sale de tu logo o de tu nombre, o la armas tú.",html:function(){
+    {t:"Elige los colores de tu negocio",a:"Japy se queda en blanco, negro y grises, y Muninn en negro e índigo. De tu paleta sale un solo color saturado, y vive solo en acentos, botones y el detalle de Muninn, para que se note que es de tu negocio. Tu paleta sale de tu logo o de tu nombre, o la armas tú.",html:function(){
       var marca=coloresMarca();
       var sw=function(cs){return '<span class="sw" style="background:'+fondoSeda(cs)+'" aria-hidden="true"></span>';};
       var html='<div class="opts una">'
@@ -856,7 +950,7 @@
       +optBtn("liso","Un solo color, liso seda","Color liso con efecto de seda con luz, sin degradado",estado.paleta==="liso",sw([estado.paletaLiso]))
       +'</div>';
       if(estado.paleta==="neutro-bn"){
-        html+='<div class="seda-preview"><div style="width:104px;flex:none">'+mascotaSVG(estado.mascota&&estado.mascota!=="neutro"?estado.mascota:"1",["#151515","#737373","#F4F4F5"])+'</div><p>Así queda en <strong>blanco y negro</strong>: negro, grises y blanco. Muninn no cambia de color; tu color solo va en el fondo y el detalle. En la siguiente pregunta eliges su pose.</p></div>';
+        html+='<div class="seda-preview"><div style="width:104px;flex:none">'+mascotaSVG(estado.mascota&&estado.mascota!=="neutro"?estado.mascota:"1",["#151515","#737373","#F4F4F5"])+'</div><p>Así queda en <strong>blanco y negro</strong>: negro, grises y blanco. Muninn no cambia de color; sin color de negocio, el acento es su índigo. En la siguiente pregunta eliges su pose.</p></div>';
       }
       if(estado.paleta==="degradado"){
         var colores=[["#C0392B","Rojo"],["#E67E22","Naranja"],["#D9A400","Amarillo"],["#1E8449","Verde"],["#148F77","Turquesa"],["#2471A3","Azul"],["#6C3483","Morado"],["#C2185B","Rosa"],["#7B4B2A","Café"],["#151515","Negro"],["#737373","Gris"],["#F4F4F5","Blanco"]];
@@ -869,7 +963,7 @@
       }
       if(estado.paleta==="liso"){
         html+='<p style="margin:18px 0 0"><label class="campo-label" for="in-color-liso">Tu color liso</label><input class="campo" id="in-color-liso" type="color" value="'+esc(estado.paletaLiso)+'" style="height:58px;padding:6px"></p>'
-        +'<div class="seda-preview"><span class="bolita-seda" id="seda-bola" style="background:'+fondoSeda([estado.paletaLiso])+'" aria-hidden="true"></span><p>Un solo color para tu <strong>fondo y detalle</strong>, con luz suave encima. Muninn sigue negro e índigo.</p></div>';
+        +'<div class="seda-preview"><span class="bolita-seda" id="seda-bola" style="background:'+fondoSeda([estado.paletaLiso])+'" aria-hidden="true"></span><p>Un solo color para tus <strong>acentos, botones y el detalle de Muninn</strong>, con luz suave encima. Muninn sigue negro e índigo.</p></div>';
       }
       return html;
     },bind:function(){
@@ -896,7 +990,7 @@
     {t:"Conoce a Muninn, tu cuervo",a:"",html:function(){
       var base=estado.logo?"con tu logo en su cuadrito":"con la inicial de «"+nombre()+"» en su cuadrito, porque no subiste logo";
       var opciones=[["1","Muninn clásico","Negro e índigo, tranquilo y atento, "+base+"."],["2","Muninn activo","Ala abierta, siempre en movimiento por ti, "+base+"."],["3","Muninn memoria","Guarda tus cuadritos en orden: clientes, citas y seguimientos, "+base+"."]];
-      return '<p class="ayuda-q" style="margin-top:-8px">Muninn es tu mascota y tu ayuda: recuerda, organiza y actúa contigo. Elige su pose; siempre negro e índigo, '+esc(base)+'. Tu color <strong>'+esc(paletaTxt().toLowerCase())+'</strong> solo va en el fondo y el detalle. Desliza o usa las flechas.</p>'
+      return '<p class="ayuda-q" style="margin-top:-8px">Muninn es tu mascota y tu ayuda: recuerda, organiza y actúa contigo. Elige su pose; siempre negro e índigo, '+esc(base)+'. Tu color <strong>'+esc(paletaTxt().toLowerCase())+'</strong> solo va en acentos, botones y su cuadrito de detalle. Desliza o usa las flechas.</p>'
       +'<p class="desliza-txt" aria-hidden="true">← Desliza para ver las 3 →</p>'
       +'<div class="carrusel-wrap"><div class="carrusel" id="carrusel-mascotas" aria-label="Tres poses de Muninn, desliza para verlas">'
       +opciones.map(function(o){var sel=estado.mascota===o[0];
@@ -908,7 +1002,7 @@
       +'<div class="modo-neutro'+(estado.mascota==="neutro"?" elegido":"")+'"><span class="bolita-seda" style="background:'+fondoSeda(coloresPaleta())+'" aria-hidden="true"></span>'
       +'<div class="txt"><h3>Modo neutro</h3><p>Solo tu cuadrito del color de tu negocio, sin Muninn.</p></div>'
       +'<button type="button" class="pill'+(estado.mascota==="neutro"?"":" ghost")+'" data-mascota="neutro" aria-pressed="'+(estado.mascota==="neutro"?"true":"false")+'">'+(estado.mascota==="neutro"?"✓ Modo neutro elegido":"Usar modo neutro")+'</button></div>'
-      +(estado.mascota?'<p class="nota-q" role="status"><strong>Ya elegiste: '+esc(mascotaTxt())+'.</strong> Te acompaña en tu Home y te ayuda en cada sección. Lo cambias cuando quieras en Mi negocio.</p>':"");
+      +(estado.mascota?'<p class="nota-q" role="status"><strong>Ya elegiste: '+esc(mascotaTxt())+'.</strong> Te acompaña en tu Home y te ayuda en cada sección. Lo cambias cuando quieras en Tu ecosistema.</p>':"");
     },bind:function(){
       var track=document.getElementById("carrusel-mascotas");
       function irA(i,suave){
@@ -1006,7 +1100,7 @@
       +'<div class="qgrid"><section class="qcard"><h2 data-foco tabindex="-1">'+esc(q.t)+'</h2><p class="ayuda-q">'+esc(q.a)+'</p>'+q.html()
       +'<div class="qnav"><button type="button" class="pill ghost" id="btn-atras">'+(editandoDesde?"Cancelar":"Atrás")+'</button>'
       +'<button type="button" class="pill" id="btn-siguiente">'+(editandoDesde?"Guardar y volver":paso===11?"Ver mi panel":"Siguiente")+'</button></div>'
-      +'<p class="nota-q">Si algo no tienes, sigue sin bloquearte: Japy propone y lo cambias en <strong>Mi negocio</strong> cuando quieras.</p></section>'
+      +'<p class="nota-q">Si algo no tienes, sigue sin bloquearte: Japy propone y lo cambias en <strong>Tu ecosistema</strong> cuando quieras.</p></section>'
       +previewHTML()+'</div>';
     q.bind();
     if(paso===11&&ordenElegido().length<4){var sig=document.getElementById("btn-siguiente");sig.disabled=true;sig.textContent="Elige las 4 secciones ("+ordenElegido().length+" de 4)";}
@@ -1014,14 +1108,14 @@
     if(paso===6&&!estado.mascota){var sig3=document.getElementById("btn-siguiente");sig3.disabled=true;sig3.textContent="Elige a Muninn o modo neutro";}
     document.getElementById("btn-atras").addEventListener("click",function(){
       if(editandoDesde==="home"){editandoDesde=null;dashboard();}
-      else if(editandoDesde){editandoDesde=null;miNegocio();}
+      else if(editandoDesde){editandoDesde=null;ecosistema();}
       else if(paso>1){paso--;pregunta();}
       else bienvenida();
     });
     document.getElementById("btn-siguiente").addEventListener("click",function(){
       guardar();
       if(editandoDesde==="home"){editandoDesde=null;dashboard();}
-      else if(editandoDesde){editandoDesde=null;miNegocio();}
+      else if(editandoDesde){editandoDesde=null;ecosistema();}
       else if(paso<11){paso++;pregunta();}
       else{estado.done=true;guardar();dashboard();}
     });
@@ -1038,16 +1132,16 @@
     var cliente=estado.cliente?CLIENTES[estado.cliente].toLowerCase():"tus clientes";
     return {
       crm:{nombre:"CRM",resumen:"Tus clientes de <strong>"+esc(nichoTxt().toLowerCase())+"</strong>, prospectos y proveedores en un solo lugar, con recordatorios de seguimiento.",
-        intro:["Aquí encuentras a tus clientes, prospectos y proveedores, con el servicio que ya entregaste.","Abajo tienes dos botones: <strong>«Volver a mi Home»</strong> te regresa a tus 4 secciones y <strong>«Mi negocio»</strong> te deja cambiar tus datos una sola vez.","Se usa así: importas tu cartera, Japy te avisa a quién dar seguimiento y registras cada venta."],
+        intro:["Aquí encuentras a tus clientes, prospectos y proveedores, con el servicio que ya entregaste.","Abajo tienes dos botones: <strong>«Volver a mi Home»</strong> te regresa a tus 4 secciones y <strong>«Tu ecosistema»</strong> te deja cambiar tus datos una sola vez.","Se usa así: importas tu cartera, Japy te avisa a quién dar seguimiento y registras cada venta."],
         puntos:["Importar desde "+(estado.herramientas.length&&estado.herramientas[0]!=="Ninguna"?esc(estado.herramientas.join(", ").toLowerCase()):"PDF, papel, HTML o foto"),"Recordatorios para "+esc(cliente),"Análisis de tu cartera"]},
       redes:{nombre:"Redes sociales",resumen:"Imágenes y reels de <strong>"+esc(nichoTxt().toLowerCase())+"</strong> para "+esc(cliente)+", con tu marca <strong>"+esc(paletaTxt())+"</strong>"+(estado.redes.length&&estado.redes[0]!=="Ninguna"?" para <strong>"+esc(redesTxt())+"</strong>":"")+".",
-        intro:["Aquí generas imágenes y reels a la medida de tu negocio, con captions y consejos.","Abajo tienes dos botones: <strong>«Volver a mi Home»</strong> te regresa a tus 4 secciones y <strong>«Mi negocio»</strong> te deja cambiar tu logo, tu paleta y tus redes.","Se usa así: Japy revisa la moda de tu nicho, genera con tu logo y tus colores, y tú publicas."],
+        intro:["Aquí generas imágenes y reels a la medida de tu negocio, con captions y consejos.","Abajo tienes dos botones: <strong>«Volver a mi Home»</strong> te regresa a tus 4 secciones y <strong>«Tu ecosistema»</strong> te deja cambiar tu logo, tu paleta y tus redes.","Se usa así: Japy revisa la moda de tu nicho, genera con tu logo y tus colores, y tú publicas."],
         puntos:["3 imágenes + 3 reels por generación","Tu logo y tu paleta "+esc(paletaTxt()),"Fuente y prompt de cada idea"]},
       finanzas:{nombre:"Finanzas",resumen:"Lo que entra y sale de <strong>"+esc(nombre())+"</strong> en un resumen claro, con tu contador inteligente para el SAT.",
-        intro:["Aquí ves tus ingresos y gastos ordenados, sin hojas sueltas.","Abajo tienes dos botones: <strong>«Volver a mi Home»</strong> te regresa a tus 4 secciones y <strong>«Mi negocio»</strong> te deja cambiar los datos de tu negocio.","Se usa así: registras lo que entra y sale, y revisas tu resumen cuando quieras."],
+        intro:["Aquí ves tus ingresos y gastos ordenados, sin hojas sueltas.","Abajo tienes dos botones: <strong>«Volver a mi Home»</strong> te regresa a tus 4 secciones y <strong>«Tu ecosistema»</strong> te deja cambiar los datos de tu negocio.","Se usa así: registras lo que entra y sale, y revisas tu resumen cuando quieras."],
         puntos:["Resumen claro de tu negocio","Contador inteligente (SAT)","Finanzas personales como extra"]},
       whatsapp:{nombre:"WhatsApp",resumen:estado.wa==="business"?"Tu WhatsApp Business"+(estado.waNum?" <strong>"+esc(estado.waNum)+"</strong>":"")+" queda listo para conectar con guía. Japy propone, tú envías.":"Japy propone la respuesta para "+esc(cliente)+" y tú decides con un clic. La conexión se hace contigo, guiada.",
-        intro:["Aquí llegan tus mensajes y Japy te propone la respuesta con el historial del cliente.","Abajo tienes dos botones: <strong>«Volver a mi Home»</strong> te regresa a tus 4 secciones y <strong>«Mi negocio»</strong> te deja cambiar tu número y tus datos.","Se usa así: cuando conectes tu WhatsApp, revisas la respuesta propuesta y tú decides si se manda; nada sale sin tu aprobación."],
+        intro:["Aquí llegan tus mensajes y Japy te propone la respuesta con el historial del cliente.","Abajo tienes dos botones: <strong>«Volver a mi Home»</strong> te regresa a tus 4 secciones y <strong>«Tu ecosistema»</strong> te deja cambiar tu número y tus datos.","Se usa así: cuando conectes tu WhatsApp, revisas la respuesta propuesta y tú decides si se manda; nada sale sin tu aprobación."],
         puntos:["Respuesta propuesta, tú envías","Análisis de cierres y trabas","Conexión guiada en Meta Business"]}
     };
   }
@@ -1060,7 +1154,7 @@
       +'<p>Este es tu <strong>Home</strong>: aquí ves tus 4 secciones ya personalizadas y por dónde empezar.</p>'
       +'<p>Toca una tarjeta para abrir su sección. Tu Home va en tu orden: <strong>'+esc(ordenTxt())+'</strong>.</p>'
       +'<ul class="resumen-chips"><li>'+esc(nichoTxt())+'</li>'+(estado.cliente?'<li>Para '+esc(CLIENTES[estado.cliente].toLowerCase())+'</li>':"")+'<li>'+esc(paletaTxt())+'</li><li>'+esc(mascotaTxt())+'</li><li>'+esc(redesTxt())+'</li>'+(estado.web.trim()?'<li>'+esc(estado.web.trim())+'</li>':"")+'</ul>'
-      +'<div class="acciones" style="justify-content:flex-start;margin-top:16px"><button type="button" class="pill small" id="btn-ordenar-home">Ordenar mi Home</button><button type="button" class="pill ghost small" id="btn-cambiar-mascota">'+(estado.mascota?"Cambiar a Muninn":"Elegir a Muninn")+'</button><button type="button" class="pill ghost small" id="btn-cambiar-paleta">Cambiar colores</button><button type="button" class="pill ghost small" id="btn-minegocio">Mi negocio</button><button type="button" class="pill ghost small" id="btn-promo2">Ver la página de Japy</button></div>'
+      +'<div class="acciones" style="justify-content:flex-start;margin-top:16px"><button type="button" class="pill small" id="btn-ecosistema">Tu ecosistema</button><button type="button" class="pill ghost small" id="btn-ordenar-home">Ordenar mi Home</button><button type="button" class="pill ghost small" id="btn-cambiar-mascota">'+(estado.mascota?"Cambiar a Muninn":"Elegir a Muninn")+'</button><button type="button" class="pill ghost small" id="btn-cambiar-paleta">Cambiar colores</button><button type="button" class="pill ghost small" id="btn-promo2">Ver la página de Japy</button></div>'
       +'</div><div class="mascota-home">'+(estado.mascota==="neutro"?mascotaArte("neutro"):mascotaSVG(estado.mascota||"1",coloresPaleta()))+'<p class="ejemplo-txt">'+esc(mascotaTxt())+'<br>'+esc(paletaTxt())+'</p></div></section>'
       +'<div class="dash-cards">'+orden.map(function(k,i){var s=secs[k];
         return '<article class="dash-card'+(k===dest?" destacada":"")+'"><span class="empieza">'+(i+1)+' · '+POS_TXT[i]+(i===0?" · Empieza aquí":"")+'</span>'
@@ -1071,7 +1165,7 @@
     document.getElementById("btn-ordenar-home").addEventListener("click",function(){ordenarHome("home");});
     document.getElementById("btn-cambiar-mascota").addEventListener("click",function(){paso=6;editandoDesde="home";pregunta();});
     document.getElementById("btn-cambiar-paleta").addEventListener("click",function(){paso=5;editandoDesde="home";pregunta();});
-    document.getElementById("btn-minegocio").addEventListener("click",miNegocio);
+    document.getElementById("btn-ecosistema").addEventListener("click",ecosistema);
     document.getElementById("btn-promo2").addEventListener("click",verPromo);
     foco();
   }
@@ -1088,7 +1182,7 @@
         +'<div class="mover"><button type="button" data-mover="'+k+':-1" '+(i===0?"disabled":"")+' aria-label="Subir '+esc(SEC_HOME[k].nombre)+'">↑ Subir</button>'
         +'<button type="button" data-mover="'+k+':1" '+(i===3?"disabled":"")+' aria-label="Bajar '+esc(SEC_HOME[k].nombre)+'">↓ Bajar</button></div></div>';
       }).join("")
-      +'<div class="qnav"><button type="button" class="pill ghost" id="btn-orden-volver">'+(desde==="minegocio"?"Volver a Mi negocio":"Volver a mi Home")+'</button>'
+      +'<div class="qnav"><button type="button" class="pill ghost" id="btn-orden-volver">'+(desde==="ecosistema"?"Volver a Tu ecosistema":"Volver a mi Home")+'</button>'
       +'<button type="button" class="pill" id="btn-orden-listo">Listo, ver mi Home</button></div></section>';
     vista.querySelectorAll("[data-mover]").forEach(function(b){b.addEventListener("click",function(){
       var partes=b.dataset.mover.split(":"),k=partes[0],dir=parseInt(partes[1],10),o=ordenCompleto(),i=o.indexOf(k),j=i+dir;
@@ -1097,7 +1191,7 @@
       var nb=vista.querySelector('[data-mover="'+k+':'+dir+'"]');
       if(nb&&!nb.disabled)nb.focus({preventScroll:true});
     });});
-    document.getElementById("btn-orden-volver").addEventListener("click",function(){if(desde==="minegocio")miNegocio();else dashboard();});
+    document.getElementById("btn-orden-volver").addEventListener("click",function(){if(desde==="ecosistema")ecosistema();else dashboard();});
     document.getElementById("btn-orden-listo").addEventListener("click",dashboard);
     if(!mantener)foco();
   }
@@ -1109,39 +1203,72 @@
       +'<div class="seccion-intro">'+s.intro.map(function(p){return "<p>"+p+"</p>";}).join("")+'</div>'
       +'<ul class="lista" style="color:var(--mut)">'+s.puntos.map(function(p){return "<li>"+p+"</li>";}).join("")+'</ul>'
       +(k==="whatsapp"?'<p class="aviso"><strong>Sin fingir conexión:</strong> tu WhatsApp todavía no está conectado. Cuando quieras, se conecta contigo con guía paso a paso en Meta Business.</p>':"")
-      +'<div class="qnav"><button type="button" class="pill ghost" id="btn-home">Volver a mi Home</button><button type="button" class="pill" id="btn-minegocio2">Mi negocio</button></div></section>';
+      +'<div class="qnav"><button type="button" class="pill ghost" id="btn-home">Volver a mi Home</button><button type="button" class="pill" id="btn-ecosistema2">Tu ecosistema</button></div></section>';
     vista.querySelector(".ico2 svg").style.width="30px";vista.querySelector(".ico2 svg").style.height="30px";
     document.getElementById("btn-home").addEventListener("click",dashboard);
-    document.getElementById("btn-minegocio2").addEventListener("click",miNegocio);
+    document.getElementById("btn-ecosistema2").addEventListener("click",ecosistema);
     foco();
   }
-  function miNegocio(){
+  function ecosistema(){
     aplicarTema();
+    var orden=ordenCompleto(),paleta=coloresPaleta();
+    var cliente=estado.cliente?CLIENTES[estado.cliente].toLowerCase():"tus clientes";
+    var herr=estado.herramientas.length&&estado.herramientas[0]!=="Ninguna"?estado.herramientas.join(", ").toLowerCase():"";
+    var sigue={
+      crm:herr?"Sigue: importar tu cartera desde "+herr+" y dar seguimiento a "+cliente+".":"Sigue: agregar a tus clientes y darles seguimiento, sin que vivan en tu cabeza.",
+      redes:"Sigue: generar 3 im\u00e1genes + 3 reels"+(estado.redes.length&&estado.redes[0]!=="Ninguna"?" para "+redesTxt():"")+" con tu logo y tu paleta.",
+      finanzas:"Sigue: registrar lo que entra y sale de "+nombre()+" y ver tu resumen claro.",
+      whatsapp:estado.wa==="business"?"Sigue: conectar tu WhatsApp Business con gu\u00eda. Japy propone, t\u00fa env\u00edas.":estado.wa==="personal"?"Sigue: pasar tu n\u00famero a Business con gu\u00eda. Japy propone, t\u00fa env\u00edas.":"Sigue: crear el WhatsApp de tu negocio con gu\u00eda, sin bloquearte."
+    };
+    var logoHTML=estado.logo?'<img src="'+estado.logo+'" alt="Logo de '+esc(nombre())+'">':esc(nombre().charAt(0).toUpperCase());
     var filas=[
-      [1,"Nombre de tu negocio",nombre()],[2,"Qué vendes",nichoTxt()],[3,"A quién le vendes",estado.cliente?CLIENTES[estado.cliente]:"Sin elegir"],
-      [4,"Logo",estado.logo?"Tu logo subido":"Sin logo: Muninn usa tu inicial"],[5,"Paleta de colores",paletaTxt()],
-      [6,"Tu cuervo Muninn",mascotaTxt()],
-      [7,"Página web",estado.web.trim()||"Japy te arma una"],[8,"Redes que usas",redesTxt()],
-      [9,"WhatsApp",(estado.wa==="business"?"Business":estado.wa==="personal"?"Personal":"Sin WhatsApp del negocio")+(estado.waNum?" · "+estado.waNum:"")],
-      [10,"Herramientas que ya usas",estado.herramientas.length?estado.herramientas.join(", "):"Ninguna"],
-      [11,"Orden de tu Home",ordenTxt()]
+      [3,"A qui\u00e9n le vendes",estado.cliente?CLIENTES[estado.cliente]:"Sin elegir"],
+      [7,"P\u00e1gina web",estado.web.trim()||"Japy te arma una"],
+      [8,"Redes que usas",redesTxt()],
+      [9,"WhatsApp",(estado.wa==="business"?"Business":estado.wa==="personal"?"Personal":"Sin WhatsApp del negocio")+(estado.waNum?" \u00b7 "+estado.waNum:"")],
+      [10,"Herramientas que ya usas",estado.herramientas.length?estado.herramientas.join(", "):"Ninguna"]
     ];
-    vista.innerHTML='<section class="qcard" style="max-width:860px;margin:0 auto">'
-      +'<h2 data-foco tabindex="-1">Mi negocio</h2>'
-      +'<p class="ayuda-q">Aquí cambias todo en un solo lugar. Ninguna sección te vuelve a pedir tu nicho ni tu negocio.</p>'
-      +'<div class="minegocio-filas">'+filas.map(function(f){
+    vista.innerHTML='<section aria-labelledby="eco-titulo">'
+      +'<div class="eco-head"><span class="eco-logo">'+logoHTML+'</span>'
+      +'<div class="eco-id"><span class="eco-tag">Borrador \u00b7 se actualiza en vivo</span>'
+      +'<h2 id="eco-titulo" data-foco tabindex="-1">Tu ecosistema Japy personalizado</h2>'
+      +'<p>As\u00ed qued\u00f3 armado el Japy de <strong>'+esc(nombre())+'</strong> \u00b7 '+esc(nichoTxt())+(estado.cliente?" \u00b7 para "+esc(cliente):"")+'.</p>'
+      +'<p>'+(estado.logo?"Con tu logo, tal cual lo subiste.":"Sin logo todav\u00eda: tu inicial te representa.")+' Edita cada parte desde aqu\u00ed y todo se actualiza al momento.</p>'
+      +'<div class="eco-edits"><button type="button" class="pill ghost small" data-editar="1">Editar nombre</button>'
+      +'<button type="button" class="pill ghost small" data-editar="2">Editar sector</button>'
+      +'<button type="button" class="pill ghost small" data-editar="4">Editar logo</button></div></div></div>'
+      +'<div class="eco-grid">'
+      +'<article class="eco-card"><h3>Tu mascota</h3>'
+      +'<div class="eco-arte">'+(estado.mascota==="neutro"?mascotaArte("neutro"):mascotaSVG(estado.mascota||"1",paleta))+'</div>'
+      +'<p><strong>'+esc(mascotaTxt())+'</strong>'+(estado.mascota==="neutro"?": solo tu cuadrito, sin Muninn.":": recuerda, organiza y act\u00faa contigo, con "+(estado.logo?"tu logo":"tu inicial")+" en su cuadrito.")+'</p>'
+      +'<button type="button" class="pill ghost small" data-editar="6">Editar mascota</button></article>'
+      +'<article class="eco-card"><h3>Paleta de tu negocio</h3>'
+      +'<div class="eco-swatches" aria-hidden="true">'+paleta.map(function(c){return '<span style="background:'+fondoSeda([c])+'"></span>';}).join("")+'</div>'
+      +'<p><strong>'+esc(paletaTxt())+'</strong>'+(estado.paleta==="degradado"&&estado.paletaColores.length<3?": te faltan colores, elige al menos 3.":".")+'</p>'
+      +'<p>Base blanco, negro y grises. Un solo color saturado de tu negocio<span class="eco-acento" aria-hidden="true"></span>solo en acentos, botones y el detalle de Muninn.</p>'
+      +'<button type="button" class="pill ghost small" data-editar="5">Editar paleta</button></article>'
+      +'</div>'
+      +'<h3 class="eco-h">Tu Home, en tu orden</h3>'
+      +'<p class="eco-h-sub">Primero, despu\u00e9s, despu\u00e9s y al final \u2014 y qu\u00e9 sigue en cada secci\u00f3n.</p>'
+      +'<div class="eco-orden">'+orden.map(function(k,i){
+        return '<article class="eco-sec'+(i===0?" primera":"")+'"><span class="eco-pos"><span class="num" aria-hidden="true">'+(i+1)+'</span>'+POS_TXT[i]+(i===0?" \u00b7 Empieza aqu\u00ed":"")+'</span>'
+        +'<span class="ico2">'+ICONOS[k]+'</span><h4>'+esc(SEC_HOME[k].nombre)+'</h4><p>'+esc(sigue[k])+'</p>'
+        +'<button type="button" class="pill small" data-sec="'+k+'">Abrir '+esc(SEC_HOME[k].nombre)+'</button></article>';
+      }).join("")+'</div>'
+      +'<div class="orden-acciones"><button type="button" class="pill ghost small" id="btn-ordenar-eco">Editar el orden de mi Home</button></div>'
+      +'<h3 class="eco-h">Contexto de tu negocio</h3>'
+      +'<p class="eco-h-sub">Lo que contaste en el cuestionario. Cambia algo y tu ecosistema, tu Home y tus secciones se actualizan solos.</p>'
+      +'<div class="ecosistema-filas">'+filas.map(function(f){
         return '<div class="fila"><div><span>'+esc(f[1])+'</span><strong>'+esc(f[2])+'</strong></div><button type="button" class="pill ghost small" data-editar="'+f[0]+'">Editar</button></div>';
       }).join("")+'</div>'
       +'<p class="aviso"><strong>Demo:</strong> tus respuestas se guardan solo en este navegador. Al volver, entras directo a tu panel.</p>'
       +'<div class="qnav"><button type="button" class="pill ghost" id="btn-borrar">Borrar respuestas demo</button>'
-      +'<button type="button" class="pill ghost" id="btn-ordenar-home2">Ordenar mi Home</button>'
       +'<button type="button" class="pill" id="btn-home2">Volver a mi Home</button></div></section>';
     vista.querySelectorAll("[data-editar]").forEach(function(b){b.addEventListener("click",function(){
-      var n=parseInt(b.dataset.editar,10);
-      if(n===11){ordenarHome("minegocio");return;}
-      paso=n;editandoDesde="minegocio";pregunta();
+      paso=parseInt(b.dataset.editar,10);editandoDesde="ecosistema";pregunta();
     });});
-    document.getElementById("btn-ordenar-home2").addEventListener("click",function(){ordenarHome("minegocio");});
+    vista.querySelectorAll("[data-sec]").forEach(function(b){b.addEventListener("click",function(){seccion(b.dataset.sec);});});
+    document.getElementById("btn-ordenar-eco").addEventListener("click",function(){ordenarHome("ecosistema");});
     document.getElementById("btn-home2").addEventListener("click",dashboard);
     document.getElementById("btn-borrar").addEventListener("click",function(){
       try{localStorage.removeItem(KEY);}catch(e){}
